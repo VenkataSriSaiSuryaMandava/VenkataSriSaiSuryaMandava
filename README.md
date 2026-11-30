@@ -118,6 +118,32 @@ Worked on simplifying Kubernetes end-to-end testing infrastructure and reducing 
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🛡️ Aegis AI — Personal Agent
+
+**[Explore Repository](https://github.com/VenkataSriSaiSuryaMandava/Personal-Agent) · [Live Application](https://aegis-ai-369j.onrender.com/) · [Product Showcase](https://www.linkedin.com/posts/venkatasrisaisuryamandava_aegisai-personalaiagent-agenticai-ugcPost-7532963737511559168-9ab4/) · [Releases](https://github.com/VenkataSriSaiSuryaMandava/Personal-Agent/releases)**
+
+An extensible, privacy-first personal AI agent designed to unify intelligent assistance, career intelligence, personal productivity, research, and autonomous workflows into a connected digital experience.
+
+**Key Areas**
+- Context-aware AI assistance, persistent memory, and multi-agent orchestration
+- Career intelligence, personalized recommendations, and application management
+- Personal productivity, research, document preparation, and knowledge management
+- Intelligent automation, scheduled workflows, and proactive AI capabilities
+- Email, calendar, browser, and extensible external integrations
+- Local-first data ownership, secure cross-device access, and permission-aware execution
+- Human-in-the-loop approvals, auditability, and AI safety guardrails
+
+**Tech Stack:** Next.js, React, TypeScript, Python, FastAPI, SQLite, Gemini AI, Docker, GitHub Actions, Render
+
+**Focus:** Agentic AI, full-stack product engineering, intelligent automation, extensible system architecture, privacy, and reliable execution.
+
+**Status:** v0.4.0 — Career Intelligence & Productivity is live; broader product scope under active development.
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🤖 Agentic AI
